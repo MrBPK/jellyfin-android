@@ -289,11 +289,21 @@ class SettingsFragment : Fragment(), BackPressInterceptor {
                 false
             }
         }
+
+        categoryHeader(PREF_CATEGORY_ABOUT) {
+            titleRes = R.string.pref_category_about
+        }
+        pref(PREF_ABOUT_BASED_ON) {
+            titleRes = R.string.pref_about_based_on
+            summaryRes = R.string.pref_about_based_on_description
+        }
     }
 
     companion object {
         const val PREF_CATEGORY_MUSIC_PLAYER = "pref_category_music"
         const val PREF_CATEGORY_VIDEO_PLAYER = "pref_category_video"
         const val PREF_CATEGORY_DOWNLOADS = "pref_category_downloads"
+        const val PREF_CATEGORY_ABOUT = "pref_category_about"
+        const val PREF_ABOUT_BASED_ON = "pref_about_based_on"
     }
 }
