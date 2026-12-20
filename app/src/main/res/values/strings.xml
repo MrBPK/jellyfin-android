@@ -183,4 +183,11 @@
     <string name="download_location_not_set_description">To download media, please select a folder where the files should be stored.</string>
     <string name="download_location_inaccessible">Download location inaccessible</string>
     <string name="download_location_inaccessible_description">The selected download location is no longer accessible. Please select a different folder to resume downloads.</string>
+    <string name="update_available_title">Update available</string>
+    <string name="update_available_message">XpertPlay %1$s is available. Download and install it now?</string>
+    <string name="update_now">Update</string>
+    <string name="update_later">Later</string>
+    <string name="update_downloading">Downloading the update…</string>
+    <string name="update_failed">Could not download the update. Try again later.</string>
+    <string name="update_allow_install">Allow XpertPlay to install apps, then open XpertPlay again to update.</string>
 </resources>

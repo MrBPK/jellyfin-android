@@ -77,7 +77,9 @@ android {
         }
     }
 
-    flavorDimensions += "variant"
+    // XpertPlay adds "distribution": the github build (website and GitHub downloads) checks GitHub for updates
+    // and installs them; the play build leaves updates to Google Play, which does not allow the install permission.
+    flavorDimensions += listOf("variant", "distribution")
     productFlavors {
         register("libre") {
             dimension = "variant"
@@ -87,6 +89,15 @@ android {
             dimension = "variant"
             buildConfigField("boolean", "IS_PROPRIETARY", "true")
             isDefault = true
+        }
+        register("github") {
+            dimension = "distribution"
+            buildConfigField("boolean", "UPDATE_CHECK", "true")
+            isDefault = true
+        }
+        register("play") {
+            dimension = "distribution"
+            buildConfigField("boolean", "UPDATE_CHECK", "false")
         }
     }
 
